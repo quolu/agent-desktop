@@ -1,0 +1,11 @@
+{
+  "title": "jev-desktop runner and skill",
+  "owner": "Isabel",
+  "botId": "bot-2e8ca15c",
+  "scope": "Node runner scripts and skill invoking agent-desktop CLI for desktop tasks.",
+  "provides": ["jev-desktop runner"],
+  "uses": [
+    { "module": "core", "port": "agent-desktop CLI & core protocol" }
+  ],
+  "source": ["scripts/jev/", "skills/jev-desktop/"]
+}

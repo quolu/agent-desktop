@@ -1,0 +1,13 @@
+{
+  "title": "agent-desktop core CLI and snapshot engine",
+  "owner": "Isabel",
+  "botId": "bot-2e8ca15c",
+  "scope": "Platform-independent CLI, accessibility snapshot, refmap, deadline, and window lookup.",
+  "provides": ["agent-desktop CLI & core protocol"],
+  "uses": [
+    { "module": "macos", "port": "macOS accessibility adapter" },
+    { "module": "windows", "port": "Windows UIA adapter" },
+    { "module": "linux", "port": "Linux AT-SPI2 adapter" }
+  ],
+  "source": ["crates/core/"]
+}

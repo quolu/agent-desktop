@@ -1,0 +1,9 @@
+{
+  "title": "Windows UI Automation adapter",
+  "owner": "Isabel",
+  "botId": "bot-2e8ca15c",
+  "scope": "Windows UI Automation tree and input dispatch.",
+  "provides": ["Windows UIA adapter"],
+  "uses": [],
+  "source": ["crates/windows/"]
+}

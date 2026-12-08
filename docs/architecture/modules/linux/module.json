@@ -1,0 +1,9 @@
+{
+  "title": "Linux AT-SPI2 adapter",
+  "owner": "Isabel",
+  "botId": "bot-2e8ca15c",
+  "scope": "Linux AT-SPI2 desktop inspection adapter.",
+  "provides": ["Linux AT-SPI2 adapter"],
+  "uses": [],
+  "source": ["crates/linux/"]
+}

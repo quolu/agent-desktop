@@ -1,0 +1,9 @@
+{
+  "title": "macOS AppKit and Accessibility adapter",
+  "owner": "Isabel",
+  "botId": "bot-2e8ca15c",
+  "scope": "macOS native accessibility tree, AppKit workspace apps, and input dispatch.",
+  "provides": ["macOS accessibility adapter"],
+  "uses": [],
+  "source": ["crates/macos/"]
+}
