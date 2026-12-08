@@ -1,0 +1,11 @@
+{
+  "title": "C ABI FFI bridge",
+  "owner": "Isabel",
+  "botId": "bot-2e8ca15c",
+  "scope": "C ABI bindings exposing agent-desktop core operations.",
+  "provides": ["C ABI bridge"],
+  "uses": [
+    { "module": "core", "port": "agent-desktop CLI & core protocol" }
+  ],
+  "source": ["crates/ffi/"]
+}
